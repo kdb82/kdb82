@@ -10,7 +10,6 @@
   <a href="https://www.linkedin.com/in/kaden-bradshaw-06988a255"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="https://kdb82.github.io/byudev-react-eportfolio/"><img src="https://img.shields.io/badge/Portfolio-1a1b27?style=for-the-badge&logo=githubpages&logoColor=7aa2f7" /></a>
   <a href="mailto:kdnbradshaw@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <img src="https://komarev.com/ghpvc/?username=kdb82&style=for-the-badge&color=7aa2f7&label=Profile+Views" />
 </p>
 
 ---
