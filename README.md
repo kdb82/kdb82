@@ -85,6 +85,15 @@ I'm a Computer Science student at **Brigham Young University** (Bioinformatics e
       <img src="https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white" />
     </td>
   </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3><a href="https://github.com/kdb82/Agent-engineering">🧠 Agent Engineering</a></h3>
+      A command-line AI agent built step by step on the OpenAI Responses API: chat with memory, streamed replies, tool calls for the shell and files, and per-session cost tracking. Includes a report for each experiment, covering prompting, reasoning effort and tool design.<br/><br/>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+      <img src="https://img.shields.io/badge/OpenAI_Responses_API-412991?style=flat-square&logo=openai&logoColor=white" />
+      <img src="https://img.shields.io/badge/Tool_Calling-000?style=flat-square" />
+    </td>
+  </tr>
 </table>
 
 <p align="center">
