@@ -18,6 +18,7 @@
 
 I'm a Computer Science student at **Brigham Young University** (Bioinformatics emphasis, graduating 2027). I build reliable backend systems and tools for AI agents.
 
+- 🎯 **Looking for:** software engineering internships and new-grad roles (2027) in backend, cloud or AI tooling
 - 🤖 **Right now:** building tools that let AI coding agents hand work off to each other reliably ([SessionRelay](https://github.com/kdb82/SessionRelay))
 - 💼 **Recently:** Software Engineer at **Byld Blue**, working on event-driven AWS pipelines, PostgreSQL performance and LLM-as-judge evaluation
 - 🧪 **I care about:** test-driven development, mutation testing, and systems that fail loudly instead of silently
