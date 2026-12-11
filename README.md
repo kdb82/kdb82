@@ -78,15 +78,6 @@ I'm a Computer Science student at **Brigham Young University** (Bioinformatics e
       <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" />
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/kdb82/jwt-pizza-service-backend">🍕 JWT Pizza</a></h3>
-      A DevOps project: a full-stack pizza ordering app with CI/CD, test-coverage gates, infrastructure as code, and Grafana monitoring and logging.<br/><br/>
-      <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
-      <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" />
-      <img src="https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white" />
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
       <h3><a href="https://github.com/kdb82/Agent-engineering">🧠 Agent Engineering</a></h3>
       A command-line AI agent built step by step on the OpenAI Responses API: chat with memory, streamed replies, tool calls for the shell and files, and per-session cost tracking. Includes a report for each experiment, covering prompting, reasoning effort and tool design.<br/><br/>
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
