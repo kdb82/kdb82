@@ -16,7 +16,7 @@
 
 ## 👋 About Me
 
-I'm a Computer Science student at Brigham Young University (Bioinformatics emphasis, graduating 2027). I build reliable backend systems and tools for AI agents. Off the clock, I enjoy a good sojourn in the wilderness and some well-timed sarcasm.
+I'm a Computer Science student at Brigham Young University (Bioinformatics emphasis, graduating 2027). I build reliable backend systems and tools for AI agents. When I'm not debugging, I enjoy a good sojourn in the wilderness, where the only thing that crashes is me, into my tent.
 
 - 🎯 **Looking for:** software engineering internships and new-grad roles (2027) in backend, cloud or AI tooling
 - 🤖 **Right now:** building tools that let AI coding agents hand work off to each other reliably ([SessionRelay](https://github.com/kdb82/SessionRelay))
