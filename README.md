@@ -91,13 +91,6 @@ I'm a Computer Science student at **Brigham Young University** (Bioinformatics e
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kdb82&theme=tokyonight" width="100%" />
 </p>
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=kdb82&theme=tokyonight" width="49%" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=kdb82&theme=tokyonight" width="49%" />
-</p>
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=kdb82&theme=tokyonight&hide_border=true" />
-</p>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7aa2f7,100:1a1b27&height=100&section=footer" />
