@@ -57,6 +57,7 @@ I'm a Computer Science student at **Brigham Young University** (Bioinformatics e
     <td width="50%" valign="top">
       <h3><a href="https://github.com/kdb82/page-breaker">🎮 Page Breaker</a></h3>
       A Chrome extension that turns any web page into a destructible pixel-art platformer. You can run, jump and blast holes through the page. The companion <a href="https://github.com/kdb82/page-breaker-harness">agent harness</a> plans, builds, reviews and repairs it on its own.<br/><br/>
+      <img src="assets/page-breaker-demo.gif" alt="Page Breaker gameplay demo" width="100%" /><br/><br/>
       <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
       <img src="https://img.shields.io/badge/Chrome_Extension-4285F4?style=flat-square&logo=googlechrome&logoColor=white" />
       <img src="https://img.shields.io/badge/Agent_Workflow-000?style=flat-square" />
