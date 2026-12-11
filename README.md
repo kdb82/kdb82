@@ -22,7 +22,11 @@ I'm a Computer Science student at **Brigham Young University** (Bioinformatics e
 - 🤖 **Right now:** building tools that let AI coding agents hand work off to each other reliably ([SessionRelay](https://github.com/kdb82/SessionRelay))
 - 💼 **Recently:** Software Engineer at **Byld Blue**, working on event-driven AWS pipelines, PostgreSQL performance and LLM-as-judge evaluation
 - 🧪 **I care about:** test-driven development, mutation testing, and systems that fail loudly instead of silently
-- 🧬 **Also into:** bioinformatics algorithms (HMMs, genome assembly, phylogeny)
+- 🧬 I'm into bioinformatics: genome assembly and HMMs are my idea of a good puzzle
+- 🇧🇷 Fluent in Portuguese: pode falar comigo em português!
+- 🐜 I sold pest control door to door before I wrote production code. I still like a hard sell, but now it's selling tests to CI
+- 🎮 I once turned the whole internet into a platformer ([Page Breaker](https://github.com/kdb82/page-breaker))
+- 🍳 Ask me what's for dinner. I built an app to answer that ([PantryPal](https://github.com/kdb82/StartupPantryPal))
 
 ## 🛠️ Tech Stack
 
